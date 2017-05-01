@@ -30,7 +30,7 @@ primitives (2d) | operators (2d) | primitives (3d) | operators (3d)
  .  | . |  . | [transform_extrude](transform_extrude) 
 
 ## The xcsg application ###
-The `xcsg` application takes a .xcsg file as input and compiles its data into a solid model, and exported to common surface mesh file formats, including STL.
+The `xcsg` application takes an input .xcsg file, compiles its data into a solid model, and exports it to common surface mesh file formats, including STL.
 
     $ xcsg --help
     

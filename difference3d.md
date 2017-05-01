@@ -2,7 +2,7 @@
 
 The boolean operator `<difference3d>` specifies the difference between the first 2d shape contained and the subsequent ones. The result is a new solid. 
 
-Example with the 3d difference of a sphere subtracted from a centered cube.
+Example of 3d difference - a sphere subtracted from a centered cube.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <xcsg version="1.0">

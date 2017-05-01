@@ -26,8 +26,8 @@ primitives (2d) | operators (2d) | primitives (3d) | operators (3d)
 [polygon](polygon)     | [intersection2d](intersection2d)| [cuboid](cuboid)         | [intersection3d](intersection3d) 
 [rectangle](rectangle) | [hull2d](hull2d)                | [cylinder](cylinder)     | [hull3d](hull3d) 
  .  | [offset2d](offset2d)  | [polyhedron](polyhedron) | [linear_extrude](linear_extrude)  
- .  | . | [sphere](sphere)         | [rotate_extrude](rotate_extrude) 
-    |     |    | [transform_extrude](transform_extrude) 
+ .  | . | [sphere](sphere)     | [rotate_extrude](rotate_extrude) 
+ .  | . |  . | [transform_extrude](transform_extrude) 
 
 ## The xcsg application ###
 The `xcsg` application takes a .xcsg file as input and compiles its data into a solid model, and exported to common surface mesh file formats, including STL.

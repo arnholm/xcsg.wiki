@@ -1,8 +1,8 @@
-# xcsg reference guide ##
+# xcsg wiki #
 
-`xcsg` is an Xml file protocol (file extension .xcsg) and an application for creating 3d solid models based on [Constructive Solid Geometry](https://en.wikipedia.org/wiki/Constructive_solid_geometry) (CSG). The file protocol provides a way to define primitives, transformations and operators for 2d and 3d objects. The application processes this information, creating a 3d solid model.
+`xcsg` is an XML file protocol (file extension .xcsg) and an application for creating 3d solid models based on [Constructive Solid Geometry](https://en.wikipedia.org/wiki/Constructive_solid_geometry) (CSG). The file protocol provides a way to define primitives, transformations and operators for 2d and 3d objects. The application processes this information, creating a 3d solid model.
 
-## The xcsg file protocol ###
+## The xcsg file protocol ##
 
 An XCSG file contains a single root tag `<xcsg>`. All direct or indirect children of this root tag shall follow strictly the definitions given here. The `<xcsg>` tag has a version attribute identifying the xcsg protocol version and  the optional global [secant tolerance](secant_tolerance) attribute. If the optional `<metadata>` child tag is present, it shall contain a `<software>`subtag to define which software name/version created the file, and `<model>` subtag twith model name and [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) formatted model creation time [UTC].
 
@@ -28,20 +28,4 @@ primitives (2d) | operators (2d) | primitives (3d) | operators (3d)
  .  | [offset2d](offset2d)  | [polyhedron](polyhedron) | [linear_extrude](linear_extrude)  
  .  | . | [sphere](sphere)     | [rotate_extrude](rotate_extrude) 
  .  | . |  . | [transform_extrude](transform_extrude) 
-
-## The xcsg application ###
-The `xcsg` application takes an input .xcsg file, compiles its data into a solid model, and exports it to common surface mesh file formats, including STL.
-
-    $ xcsg --help
-    
-    xcsg command line options & arguments:
-      -h [ --help ]         Show this help message.
-      --amf                 output AMF file (Additive Manufacturing Format)
-      --csg                 output CSG file (OpenSCAD)
-      --stl                 output STL file (STereoLitography)
-      --astl                output STL file (STereoLitography) - ASCII
-      --obj                 output OBJ file (Wavefront format)
-      --off                 output OFF file (Geomview Object File Format)
-      <xcsg-file>           path to input .xcsg file (required)
-
 

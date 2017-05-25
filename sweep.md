@@ -1,10 +1,10 @@
 # sweep  
 
-The `<sweep>` operator is similar to linear/rotate extrude as it extends a 2d shape into a solid, but `<sweep>` is more general as it sweeps the 2d shape along a cubic spline curve, with options to control the orientation and scale of the swept profile along the sweep curve. 
+The `<sweep>` operator is similar to linear/rotate extrude as it extends a 2d shape into a solid, but `<sweep>` is more general as it uses a cubic spline curve, with options to control the orientation and scale of the swept profile along the curve. 
 
 > _Limitation: The swept body is not allowed to self-intersect in any way, implying that the sweep curve must not define a closed loop. If self-intersection occurs for any reason, the outcome is undefined._
 
-Given the above, the sweep feature can be introduced by first considering an ordinary `<linear_extrude>` of a profile assembled from 2 rectangles. The purpose is to define the profile orientation used in sweeping:
+Given the above, the sweep feature can be introduced by first considering an ordinary `<linear_extrude>` of a profile assembled from 2 rectangles, in order to define the profile orientation used in sweeping:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <xcsg version="1.0">
@@ -20,13 +20,13 @@ Given the above, the sweep feature can be introduced by first considering an ord
     </linear_extrude>
 </xcsg>
 ```
-The 2d profile is created in the xy-plane and extruded 0.5 units in z-direction, to illustrate the profile.
+The 2d profile is created in the xy-plane and extruded slightly in z-direction, to illustrate the profile.
 
 ![](images/sweep1_linear_extrude.png)
 
-For the purposes of `<sweep>`, the 2d y-direction is considered the profile "up" direction. During sweep, the profile plane is oriented normal to the sweep curve tangent and the profile "up" direction is guided by the sweep curve "up" vector.
+In `<sweep>`, the 2d y-direction is considered the profile "up" direction. For any position on the sweep curve, the profile plane is oriented normal to the curve tangent and the profile "up" direction is guided by the sweep curve "up" vector (vx,vy,vz).
 
-The profile above is now used in a `<sweep>` operation containing a `<spline_path>`. The path is a cubic spline curve defined using (x,y,z) coordinates and (vx,vy,vz) "up" vectors in each control point. In this example, the coordinates define a non-straight curve and the "up" vectors are all constant unit-length vectors (vx,vy,vz)=(0,1,0):
+To sweep the profile above, `<linear_extrude>` is replaced by `<sweep>` containing a `<spline_path>`. The path is a cubic spline curve defined using (x,y,z) coordinates and (vx,vy,vz) "up" vectors in each control point. In the example below, the coordinates define a non-straight curve and the "up" vectors are all constant unit-length vectors (vx,vy,vz)=(0,1,0):
 
 ```xml
 <xcsg version="1.0">
@@ -57,7 +57,7 @@ The profile above is now used in a `<sweep>` operation containing a `<spline_pat
 The result is a solid with the expected shape:
 ![](images/sweep1_sweep_sine_curve.png)
 
-This can be brought one step further by gradually modifying the profile orientation so that the top end is rotated e.g. 45 degrees relative to the start. At the same time the length of the profile up-vector is gradually reduced so the top end is scaled down by a factor 0.25 relative to the starting unit vector. The result is a more complex sweep shape (numbers below have been edited for clarity of presentation):
+This can be brought one step further by gradually modifying the profile orientation so that the top end is rotated e.g. 45 degrees relative to the start at bottom. At the same time the length of the profile up-vector is gradually scaled down by to reach a factor 0.25 at the top, relative to the starting unit vector. The result is a more complex solid (numbers below have been edited for clarity of presentation):
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -87,7 +87,7 @@ This can be brought one step further by gradually modifying the profile orientat
 </xcsg>
 ```
 
-The result is a different solid following the original curve, but with varying profile scale and orientation:
+The solid follows the original curve, but has varying profile scale and orientation:
 
 ![](images/sweep1_sweep_sine_rot_scale.png)
 

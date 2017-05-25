@@ -28,4 +28,5 @@ primitives (2d) | operators (2d) | primitives (3d) | operators (3d)
  .  | [offset2d](offset2d)  | [polyhedron](polyhedron) | [linear_extrude](linear_extrude)  
  .  | . | [sphere](sphere)     | [rotate_extrude](rotate_extrude) 
  .  | . |  . | [transform_extrude](transform_extrude) 
+ .  | . |  . | [sweep](sweep) 
 

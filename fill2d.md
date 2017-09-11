@@ -1,7 +1,7 @@
 # fill2d  
 
 
-The boolean operator `<fill2d>` fills any internal holes a 2d shape. The result is a new 2d shape. It works similar to hull2d, but where hull2d leaves a convex shape as a result, fill2d leaves the original outer contour untouched, even if it is concave.
+The boolean operator `<fill2d>` fills any internal holes in a 2d shape. The result is a new 2d shape. It works similar to hull2d, but where hull2d leaves a convex shape as a result, fill2d leaves the original outer contour untouched, even if it is concave.
 
 The following example first shows creation of a 2d shape with holes, extruded to create a 3d solid. Scroll down to see the same shape processed with fill2d.
 ```xml

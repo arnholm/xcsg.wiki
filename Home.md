@@ -21,12 +21,13 @@ The file contents are 2d and 3d primitives and operators as shown below. 3d obje
 
 primitives (2d) | operators (2d) | primitives (3d) | operators (3d)
 ------------ | ------------- | ------------ | -------------
-[circle](circle)            | [union2d](union2d)              | [cone](cone)             | [union3d](union3d) 
-[square](square)            | [difference2d](difference2d)    | [cube](cube)             | [difference3d](difference3d) 
-[polygon](polygon)          | [intersection2d](intersection2d)| [cuboid](cuboid)         | [intersection3d](intersection3d) 
-[rectangle](rectangle)      | [fill2d](fill2d)                | [cylinder](cylinder)     | [hull3d](hull3d) 
- .                          | [hull2d](hull2d)                | [polyhedron](polyhedron) | [linear_extrude](linear_extrude)  
- .                          | [offset2d](offset2d)            | [sphere](sphere)         | [rotate_extrude](rotate_extrude) 
- .                          |                               . |                        . | [transform_extrude](transform_extrude) 
- .                          |                               . |                        . | [sweep](sweep) 
+[circle](circle.md)         | [union2d](union2d.md)              | [cone](cone.md)             | [union3d](union3d.md) 
+[square](square.md)         | [difference2d](difference2d.md)    | [cube](cube.md)             | [difference3d](difference3d.md) 
+[polygon](polygon.md)       | [intersection2d](intersection2d.md)| [cuboid](cuboid.md)         | [intersection3d](intersection3d.md) 
+[rectangle](rectangle.md)   | [fill2d](fill2d.md)                | [cylinder](cylinder.md)     | [hull3d](hull3d.md) 
+ .                          | [hull2d](hull2d.md)                | [polyhedron](polyhedron.md) | [linear_extrude](linear_extrude.md)  
+ .                          | [offset2d](offset2d.md)            | [sphere](sphere.md)         | [rotate_extrude](rotate_extrude.md) 
+ .                          | [minkowski2d](minkowski2d.md)      |                           . | [transform_extrude](transform_extrude.md) 
+ .                          |                                  . |                           . | [sweep](sweep.md) 
+ .                          |                                  . |                           . | [minkowski3d](minkowski3d.md) 
 

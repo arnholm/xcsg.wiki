@@ -4,7 +4,7 @@ A polyhedron defines a closed volume limited by a surface mesh consisting of ver
 
 ## Polyhedron with implicit faces - convex hull
 
-A polyhedron can be specified with zero faces as long as it has 3 or more vertices not all lying in the same plane. In this case the polyhedron is understood as equivalent to a convex hull (ref. [hull3d](hull3d)) defined from the polyhedron vertices, the faces are automatically computed. 
+A polyhedron can be specified with zero faces as long as it has 4 or more vertices not all lying in the same plane. In this case the polyhedron is understood as equivalent to a convex hull (ref. [hull3d](hull3d)) defined from the polyhedron vertices, the faces are automatically computed. 
 
 ## Polyhedron with explicit faces
 

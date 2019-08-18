@@ -28,6 +28,6 @@ primitives (2d) | operators (2d) | primitives (3d) | operators (3d)
  .                          | [hull2d](hull2d)                | [polyhedron](polyhedron) | [linear_extrude](linear_extrude)  
  .                          | [offset2d](offset2d)            | [sphere](sphere)         | [rotate_extrude](rotate_extrude) 
  .                          | [minkowski2d](minkowski2d)      |                           . | [transform_extrude](transform_extrude) 
- .                          |                                  . |                           . | [sweep](sweep) 
+ .                          | [projection2d](projection2d)       |                           . | [sweep](sweep) 
  .                          |                                  . |                           . | [minkowski3d](minkowski3d) 
 
